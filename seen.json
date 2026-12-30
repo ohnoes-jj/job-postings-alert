@@ -1,13 +1,21 @@
 {
  "initialized": true,
  "last_active": {
-  "samsung": [],
+  "samsung": [
+   "23734"
+  ],
   "skhynix": [
    "R262752"
   ]
  },
- "last_checked_at": "2026-12-29T08:58:59+09:00",
+ "last_checked_at": "2026-12-30T12:36:27+09:00",
  "seen": {
+  "samsung:23734": {
+   "company": "삼성전자 DX부문",
+   "deadline": "2027.01.11",
+   "first_seen": "2026-12-30T12:36:27+09:00",
+   "title": "경력사원 채용(가스안전관리, 물리치료사)"
+  },
   "skhynix:R262752": {
    "company": "SK하이닉스",
    "deadline": "2027년 01월 05일(화)",
